@@ -2,7 +2,7 @@
 
 A simple habit tracking project
 
-**description**
+### description
 
 This program creates a special habit table where you can check off completed habits.
 
