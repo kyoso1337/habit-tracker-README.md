@@ -27,5 +27,3 @@ This program makes a habit counter.
 - Click on the HTML file and wait for it to load.
 - After downloading, open the file in your browser and you're all set, ready to use.
 
-
-[HTML.FILE](
