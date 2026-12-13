@@ -12,7 +12,7 @@ This program creates a special habit table where you can check off completed hab
 ## HabitTracker 
 
 | **Habits** | **Sun** | **Mon** | **Tue** | **Wed** | **Thu** | **Fri** | **Sat**|
-|---|---|---||---|---|---||---|---|---||---|---|---|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Reading** | 
 | **English** |
 | **Coding**  |
