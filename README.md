@@ -1,4 +1,6 @@
 # habit-tracker-README.md
 
-тестовый проект для портфолио. Трекер привычек
----
+A simple habit tracking project
+
+### My Habits
+
