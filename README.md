@@ -9,7 +9,7 @@ This program makes a habit counter.
 
 ---
 
-## HabitTracker 
+## HabitTracker (Example)
 
 | Habit | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
 |---|---|---|---|---|---|---|---|
@@ -17,3 +17,5 @@ This program makes a habit counter.
 | English | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Coding | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Sport | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+
+
